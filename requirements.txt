@@ -10,3 +10,4 @@ langchain_community==0.4.2
 pydantic==2.13.5
 apscheduler==3.11.3
 pymysql==1.2.4
+gql==4.4.0
