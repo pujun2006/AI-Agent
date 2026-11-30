@@ -40,6 +40,7 @@ Resume Parsing and Storage.py代码实现了一个**基于通义千问（Qwen）
 
 ### 二、 运行结果
 <img width="853" height="485" alt="989955a5-4d18-496c-adf0-d269d553b2a9" src="https://github.com/user-attachments/assets/0b3d1f56-4f55-41d3-9997-036fe644331c" />
+<img width="1174" height="109" alt="e52bfde7-94a2-4d44-88ff-7be175606d70" src="https://github.com/user-attachments/assets/5c0b6fe7-9949-4ac9-a715-5850f82261fb" />
 
 ---
 ### 三、 潜在问题与改进建议
