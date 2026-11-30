@@ -13,3 +13,5 @@
 - [Travel Booking Agent](./Travel%20Booking%20Agent)
 ### 第六章：翻译智能体
 - [Translation Agent](./Translation%20Agent)
+### 第七章：邮件助手智能体
+- [Email Assistant Agent](./Email%20Assistant%20Agent)
