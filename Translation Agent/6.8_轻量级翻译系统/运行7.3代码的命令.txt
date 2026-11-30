@@ -1,0 +1,2 @@
+1.运行Complete intelligent translation system.py，选择 3
+2.cmd中输入：curl -X POST http://localhost:5000/translate -H "Content-Type: application/json" -d "{\"text\": \"What is 5G technology?\", \"target_language\": \"zh\"}"
