@@ -11,3 +11,5 @@
 - [LlamaIndex Empowers Agentic Applications](./LlamaIndex%20Empowers%20Agentic%20Applications)
 ### 第五章：出行订票智能体
 - [Travel Booking Agent](./Travel%20Booking%20Agent)
+### 第六章：翻译智能体
+- [Translation Agent](./Translation%20Agent)
