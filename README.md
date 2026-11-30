@@ -17,3 +17,5 @@
 - [Email Assistant Agent](./Email%20Assistant%20Agent)
 ### 第八章：简历助手智能体
 - [Interview Assistant Agent](./Interview%20Assistant%20Agent)
+### 第九章：物品推荐智能体
+- [Item Recommendation Agent](./Item%20Recommendation%20Agent)
