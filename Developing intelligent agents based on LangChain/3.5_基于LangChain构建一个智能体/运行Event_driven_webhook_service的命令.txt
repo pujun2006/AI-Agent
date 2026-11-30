@@ -1,0 +1,3 @@
+1.先运行Event_driven_webhook_service.cpp
+2.在pycharm终端运行：uvicorn "3_Build an all-around intelligent agent using LangChain.Event_driven_webhook_service:app" --reload --port 8000
+3.以md管理员身份运行：curl -X POST "http://127.0.0.1:8000/webhook/new-order" -H "Content-Type: application/json" -d "{\"order_id\": \"ORD-20260930-001\", \"amount\": 150000.0, \"user_type\": \"新注册企业用户\"}"
