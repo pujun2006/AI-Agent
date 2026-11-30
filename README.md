@@ -9,3 +9,5 @@
 - [Developing intelligent agents based on LangChain](./Developing%20intelligent%20agents%20based%20on%20LangChain)
 ### 第四章：LlamaIndex赋能智能体应用
 - [LlamaIndex Empowers Agentic Applications](./LlamaIndex%20Empowers%20Agentic%20Applications)
+### 第五章：出行订票智能体
+- [Travel Booking Agent](./Travel%20Booking%20Agent)
