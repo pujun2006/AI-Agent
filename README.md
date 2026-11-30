@@ -7,3 +7,5 @@
 - [Agent Technical Framework Powered by Large Models](./Agent%20Technical%20Framework%20Powered%20by%20Large%20Models)
 ### 第三章：基于LangChain开发智能体
 - [Developing intelligent agents based on LangChain](./Developing%20intelligent%20agents%20based%20on%20LangChain)
+### 第四章：LlamaIndex赋能智能体应用
+- [LlamaIndex Empowers Agentic Applications](./LlamaIndex%20Empowers%20Agentic%20Applications)
