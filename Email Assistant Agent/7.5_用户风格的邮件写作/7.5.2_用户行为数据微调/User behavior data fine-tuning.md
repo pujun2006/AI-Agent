@@ -16,7 +16,7 @@ if tokenizer.pad_token is None:
 
 ```
 
-* **`AutoTokenizer` 与 `AutoModelForCausalLM**`：分别加载文本分词器（将字符串转为 token ID）和因果语言模型（从左到右预测下一个 token，适合生成任务）。
+* **`AutoTokenizer` 与 `AutoModelForCausalLM`**：分别加载文本分词器（将字符串转为 token ID）和因果语言模型（从左到右预测下一个 token，适合生成任务）。
 * **`Qwen2.5-0.5B-Instruct`**：通义千问 2.5 系列中参数量约 5 亿的指令微调小模型，显存占用较低，适合本地验证或快速实验。
 * **`trust_remote_code=True`**：允许加载模型仓库中包含的自定义代码逻辑。
 * **`pad_token = eos_token`**：批处理时需将不同长度的句子补齐到相同长度。若分词器未单独定义填充符，将其设为句尾结束符（`eos_token`）是常见做法。
