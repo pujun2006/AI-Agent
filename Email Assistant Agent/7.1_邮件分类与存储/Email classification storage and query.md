@@ -1,4 +1,4 @@
-Email classification storage and query.py代码（`db_email_manager.py`）是一个基于 **PostgreSQL** 和 **psycopg2** 的邮件存储与分类查询模块。整体结构清晰、层次分明，具备连接池管理、分类校验、参数化防注入以及基础演示逻辑。
+Email classification storage and query.py代码是一个基于 **PostgreSQL** 和 **psycopg2** 的邮件存储与分类查询模块。整体结构清晰、层次分明，具备连接池管理、分类校验、参数化防注入以及基础演示逻辑。
 
 下面按模块详细说明其设计与实现细节，并指出潜在可优化的点。
 
