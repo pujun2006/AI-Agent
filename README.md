@@ -15,3 +15,5 @@
 - [Translation Agent](./Translation%20Agent)
 ### 第七章：邮件助手智能体
 - [Email Assistant Agent](./Email%20Assistant%20Agent)
+### 第八章：简历助手智能体
+- [Interview Assistant Agent](./Interview%20Assistant%20Agent)
