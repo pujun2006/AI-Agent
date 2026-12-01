@@ -21,3 +21,5 @@
 - [Item Recommendation Agent](./Item%20Recommendation%20Agent)
 ### 第十章：写作助手智能体
 - [Writing Assistant Agent](./Writing%20Assistant%20Agent)
+### 第十一章：智能在线客服智能体
+- [Intelligent Online Customer Service](./Intelligent%20Online%20Customer%20Service)
