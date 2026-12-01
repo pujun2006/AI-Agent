@@ -1,6 +1,4 @@
-Writing agent based on user preferences.py这段代码基于 **LangChain** 和阿里云通义千问（Qwen）**大模型，实现了一个支持**风格（Style）、语气（Tone）、长度（Length）多维度定制的个性化写作助手。
-
-与上一份偏重“翻译+后处理术语校准”的代码不同，这份代码的核心亮点在于“提示词工程（Prompt Engineering）与推理参数（`max_tokens`、`temperature`）的动态联动”。
+Writing agent based on user preferences.py这段代码基于 **LangChain** 和阿里云通义千问（Qwen）**大模型，实现了一个支持**风格（Style）、语气（Tone）、长度（Length）多维度定制的个性化写作助手。这份代码的核心亮点在于“提示词工程（Prompt Engineering）与推理参数（`max_tokens`、`temperature`）的动态联动”。
 
 ---
 
