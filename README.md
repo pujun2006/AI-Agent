@@ -19,3 +19,5 @@
 - [Interview Assistant Agent](./Interview%20Assistant%20Agent)
 ### 第九章：物品推荐智能体
 - [Item Recommendation Agent](./Item%20Recommendation%20Agent)
+### 第十章：写作助手智能体
+- [Writing Assistant Agent](./Writing%20Assistant%20Agent)
